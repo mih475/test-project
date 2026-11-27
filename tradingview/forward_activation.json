@@ -24,14 +24,15 @@
   "clock_basis": "Both alerts observed Active",
   "last_verified_account": "iaqhan_sidegig",
   "trigger": "Order fills only",
-  "last_verified_utc": "2026-11-20T22:50:30Z",
+  "last_verified_utc": "2026-11-27T22:22:05Z",
   "forward_clock_restarted": false,
   "display_timezone": "not labeled in alert details; timestamps preserved exactly as displayed",
-  "last_review_path": "tradingview/reviews/2026-11-20/REVIEW.md",
-  "collection_status": "active_verified_no_new_events",
+  "last_review_path": "tradingview/reviews/2026-11-27/REVIEW.md",
+  "collection_status": "active_verified_fills_reconciled",
   "recording_gap_from_session": "2026-11-13",
   "renewal_required": false,
   "reactivation_time_utc": null,
   "reactivation_note": "User reported renewal November 16; both visually Active November 20. Exact reactivation timestamp unavailable. Preserve November 13-to-reactivation gap; do not backfill.",
-  "calendar_maintenance_required_before_2027": true
+  "calendar_maintenance_required_before_2027": true,
+  "last_recorded_fill_utc": "2026-11-25T21:00:00Z"
 }
