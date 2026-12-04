@@ -1,0 +1,1 @@
+Verified December 4, 2026 at 22:40 UTC. Both alerts green Active, CME_MINI:MES1! 15m, order fills only. A expiration January 14, 2027 at 21:12; B January 14, 2027 at 21:11. Expiry timezone unlabeled. Last triggered December 3, 2026 21:00 UTC.
