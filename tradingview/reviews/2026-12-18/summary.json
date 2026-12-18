@@ -1,0 +1,36 @@
+{
+  "review_date": "2026-12-18",
+  "recorded_through_session": "2026-12-18",
+  "forward_start_utc": "2026-10-13T04:10:53.537Z",
+  "reactivation_time_utc": null,
+  "recording_gap_from_session": "2026-11-13",
+  "alerts": {
+    "A": "Active",
+    "B": "Active"
+  },
+  "new_fill_events": 12,
+  "A": {
+    "signals": 26,
+    "completed_trades": 26,
+    "new_completed_trades": 3,
+    "week_net_pnl_usd": 543.0,
+    "win_rate": 0.5384615384615384,
+    "dollar_profit_factor_after_commissions": 1.2218766200103681,
+    "expectancy_r": 0.0935932748597817,
+    "net_pnl_usd": 321.0,
+    "closed_equity_max_drawdown_usd": 734.75,
+    "near_threshold_signals": 0
+  },
+  "B": {
+    "signals": 22,
+    "completed_trades": 22,
+    "new_completed_trades": 3,
+    "week_net_pnl_usd": 303.0,
+    "win_rate": 0.36363636363636365,
+    "dollar_profit_factor_after_commissions": 0.7402402402402403,
+    "expectancy_r": -0.06429502391433993,
+    "net_pnl_usd": -389.25,
+    "closed_equity_max_drawdown_usd": 1105.0,
+    "near_threshold_signals": 1
+  }
+}
