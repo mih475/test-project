@@ -1,6 +1,6 @@
 # MES diagnostic forward test — renewed alerts verified Active
 
-**Current status, verified December 11, 2026:** both diagnostic alerts visually green Active under iaqhan_sidegig, MES1! 15m, Order fills only. Expiry A January 14, 2027 at 21:12; B at 21:11 (dialog timezone unlabeled). Eight new live fills and four inferred signals recorded for December 8–9; two completed trades per candidate. December 9 live stop fills differ from historical exports; live fills retained and mismatches flagged. Cumulative net A -$222.00 / 23 trades; B -$692.25 / 19 trades. B has one near-threshold signal, included. Exact reactivation unavailable; original start and November 13-to-reactivation gap preserved. See reviews/2026-12-11/REVIEW.md.
+**Current status, verified December 18, 2026:** both alerts visually green Active under iaqhan_sidegig, MES1! 15m, Order fills only. Expiry A January 14, 2027 at 21:12; B at 21:11 (timezone unlabeled). Twelve new live fills, six inferred signals and six completed trades (three per candidate) for December 16–18 reconcile to matching exports. Cumulative net A +$321.00 / 26 trades; B -$389.25 / 22 trades. B near-threshold count remains one, included. Original start and November 13-to-reactivation gap preserved; exact reactivation unknown. See reviews/2026-12-18/REVIEW.md.
 
 **Before January:** the 2026-only Pine calendar prevents 2027 entries. Reviewed 2027 calendar maintenance and refreshed alert snapshots are still required; no source, calendar, or alert snapshots were changed in this review.
 
@@ -23,5 +23,6 @@ Weekly reconciliation and performance review is scheduled for Friday afternoons,
 ## October 13 direct verification
 
 Account iaqhan_sidegig. Both existing alerts were found with green Active status; no duplicates were created. Trigger changed to Order fills only, corresponding strategy and 15m interval confirmed, original JSON message preserved, webhook unchecked on both. Creation details shown: A October 12 21:10:07; B October 12 21:10:32. Expiration shown: A November 12 21:08; B November 12 22:10. These are UI timestamps; no timezone is labeled in the alert details. Forward clock was not restarted. No account orders submitted.
+
 
 
