@@ -1,8 +1,8 @@
 # MES diagnostic forward test — renewed alerts verified Active
 
-**Current status, verified December 25, 2026:** both alerts visually green Active under iaqhan_sidegig, MES1! 15m, Order fills only. Expiry A January 14, 2027 at 21:12; B at 21:11 (timezone unlabeled). Four new live fills, two inferred signals and two completed trades (one per candidate) on December 23 reconcile to matching exports. Cumulative net A +$403.25 / 27 trades; B -$315.75 / 23 trades. B near-threshold count remains one, included. Original start and November 13-to-reactivation gap preserved; exact reactivation unknown. See reviews/2026-12-25/REVIEW.md.
+**Current status, verified January 1, 2027:** both alerts visually green Active under iaqhan_sidegig, MES1! 15m, Order fills only. Expiry A January 14, 2027 at 21:12; B at 21:11 (timezone unlabeled). Four new live fills and two inferred signals on December 28 reconcile to matching exports: A RTH close +$63.50, B target +$74.75. Cumulative net A +$466.75 / 28 completed trades; B -$241.00 / 24. B near-threshold count remains one, included. Original start and November 13-to-reactivation gap preserved; exact reactivation unknown. See reviews/2027-01-01/REVIEW.md.
 
-**Before January:** the 2026-only Pine calendar prevents 2027 entries. Reviewed 2027 calendar maintenance and refreshed alert snapshots are still required; no source, calendar, or alert snapshots were changed in this review.
+**Calendar maintenance overdue:** the 2026-only Pine calendar prevents 2027 entries despite Active alerts. Reviewed 2027 holiday-calendar maintenance and refreshed alert snapshots are required. No source, calendar, or snapshots changed during this review.
 
 ## Original activation and operating rules
 
@@ -23,6 +23,7 @@ Weekly reconciliation and performance review is scheduled for Friday afternoons,
 ## October 13 direct verification
 
 Account iaqhan_sidegig. Both existing alerts were found with green Active status; no duplicates were created. Trigger changed to Order fills only, corresponding strategy and 15m interval confirmed, original JSON message preserved, webhook unchecked on both. Creation details shown: A October 12 21:10:07; B October 12 21:10:32. Expiration shown: A November 12 21:08; B November 12 22:10. These are UI timestamps; no timezone is labeled in the alert details. Forward clock was not restarted. No account orders submitted.
+
 
 
 
